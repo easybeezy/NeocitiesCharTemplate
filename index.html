@@ -1,0 +1,634 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Change text in title element to change the tab title for each page. -->
+    <title>tepkunset - Amaris Lavellan</title>
+    <link href="style.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/flexmasonry/dist/flexmasonry.css">
+    <script src="https://unpkg.com/flexmasonry/dist/flexmasonry.js"></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+        <div class="inner-container">
+            <!-- 
+                MAIN NAVIGATION
+
+                To add a new character to the site nav:
+                - First create a new folder with your character's name without spaces ("example_character" is the existing example)
+                - Then duplicate the example_character.html file and change the name of that as well to the character's name without spaces (ex. "example_character.html")
+                - Add a new 'li' elemente to the 'ul' below with a link to that file formatted like './folder_name/file_name.html' (ex. "./example_character/example_character.html")
+                - Make sure to add this li to the main nav in every html file so that it shows up in the nav on all pages
+                - Add the 'selected-nav' class to the li that corresponds to the current html file (so in the example_character.html file you would add to the li that links to that file) in order to highlight the current page link in the nav
+            -->
+            <nav class="main-nav">
+                <ul>
+                    <li class="selected-nav">
+                        <a href="/">Amaris Lavellan</a>
+                    </li>
+                    <li>
+                        <a href="./example_character/example_character.html">Example Character</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <!-- 
+            HEADER
+
+            - The below header contains the page name and the quote 
+        -->
+        <header class="inner-container">
+            <h1>Amaris Lavellan</h1>
+            <blockquote>
+                <p>“You're the one they're calling the Herald.”</p>
+                <p>“If you know a way to make them stop, I am all ears.”</p>
+            </blockquote>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <div class="main-content-wrapper inner-container">
+            
+            <!-- LEFT SECTION -->
+            <section class="left-content">
+                
+                <!--
+                    CONTENT NAVIGATION
+
+                    - The below navigation is for the contents of the page.
+                    - Each li element contains a link to a section on the page. This is done using the 'id' element. The code 'href="#profile"' will jump down the page to the element with the id 'profile'. (Each id must be unique per page, but they can be repeated on separate pages.)
+                    - The li elements containing a ul element are sub-sections. You can add further sub-sections if necessary by creating a li in whichever ul you want to add a subsection to and then adding a ul inside that li with its own li elements.
+                -->
+                <div class="content-nav">
+                    <button class="toggle-content-nav">
+                        <span><i class="fa fa-list"></i> Contents</span>
+                        <span><i class="fa fa-chevron-down"></i></span>
+                    </button>
+                    <nav>
+                        <ul>
+                            <li>
+                                <a href="#profile">Profile</a>
+                            </li>
+                            <li>
+                                <a href="#links">Links</a>
+                            </li>
+                            <li>
+                                <a href="#background">Background</a>
+                            </li>
+                            <li>
+                                <a href="#involvement">Involvement</a>
+                            </li>
+                            <li>
+                                <ul>
+                                    <li>
+                                        <a href="#da-inquisition">Dragon Age: Inquisition</a>
+                                    </li>
+                                    <li>
+                                        <ul>
+                                            <li>
+                                                <a href="#jaws-of-hakkon">Jaws of Hakkon</a>
+                                            </li>
+                                            <li>
+                                                <a href="#the-descent">The Descent</a>
+                                            </li>
+                                            <li>
+                                                <a href="#trespasser">Trespasser</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="#da-veilguard">Dragon Age: The Veilguard</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#traits">Traits</a>
+                            </li>
+                            <li>
+                                <a href="#trivia">Trivia</a>
+                            </li>
+                            <li>
+                                <a href="#gallery">Gallery</a>
+                            </li>
+                            <li>
+                                <a href="#spotify">Spotify Playlist</a>
+                            </li>
+                            <li>
+                                <a href="#family">Family</a>
+                            </li>
+                            <li>
+                                <a href="#reference">Reference</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                
+                <!-- 
+                    PROFILE IMAGE 
+
+                    - Each example character folder should have its own image folder within it. Then you can just preface each image filename with './images/' to pull from the image folder that's in the same folder as the current html file.
+                    - So for example, in example_character.html file the './images/' prefix tells the site to pull from the images folder inside the example_character folder.
+                -->
+                <img
+                    src="./images/crop3.webp"
+                    alt="Amaris Lavellan"
+                />
+                
+                <!--
+                    PROFILE DETAILS
+
+                    - The profile details are just set up in a table. Each tr element is a row and each td is a cell in that row.
+                -->
+                <article id="profile">
+                    <header class="article-header">
+                        <h2>Profile</h2>
+                    </header>
+                    <table>
+                        <tr>
+                            <td>Name</td>
+                            <td>Amaris Lavellan</td>
+                        </tr>
+                        <tr>
+                            <td>Pronouns</td>
+                            <td>She/Her</td>
+                        </tr>
+                        <tr>
+                            <td>Sexuality</td>
+                            <td>(Biromantic) Asexual</td>
+                        </tr>
+                        <tr>
+                            <td>Titles</td>
+                            <td>Inquisitor</td>
+                        </tr>
+                        <tr>
+                            <td>Affiliation</td>
+                            <td>The Inquisition</td>
+                        </tr>
+                        <tr>
+                            <td>Age</td>
+                            <td>30 (as of 9:41 Dragon)</td>
+                        </tr>
+                        <tr>
+                            <td>Lineage</td>
+                            <td>Elf</td>
+                        </tr>
+                        <tr>
+                            <td>Class</td>
+                            <td>Mage (Rift Magic)</td>
+                        </tr>
+                    </table>
+                </article>
+
+                <!--
+                    LINKS
+
+                    - Just add a new li element with an a element inside it to the below ul to add additional links.
+                -->
+                <article id="links">
+                    <header class="article-header">
+                        <h2>Links</h2>
+                    </header>
+                    <ul class="icon-list">
+                        <li>
+                            <a href="https://www.tumblr.com/dalishious/tagged/amaris%20lavellan">
+                                Tumblr Tag (#amaris lavellan)
+                            </a>
+                        </li>
+                    </ul>
+                </article>
+            </section>
+
+            <div class="secondary-content-wrapper">
+
+                <!-- MIDDLE SECTION -->
+                <section class="middle-content">
+
+                    <!-- This just contains the text that goes above the background section. You can remove this if you want and the content will adjust accordingly. -->
+                    <article>
+                        <p>
+                            <strong>Amaris Lavellan</strong> is a Dalish elven mage, better known to the world as the Inquisitor, or much to her displeasure and discouragement, the "Herald of Andraste."
+                        </p>
+                    </article>
+
+                    <!--
+                        BACKGROUND SECTION
+
+                        - To add additional text just make sure every paragraph is wrapped in a p tag and all the spacing should be handled for you.
+                    -->
+                    <article id="background">
+                        <header class="article-header">
+                            <h2>Background</h2>
+                        </header>
+                        <p>
+                            For a long time, the Dalish Clan Lavellan was known as having no magic. Some wondered if a curse was placed on them. It was always necessary to adopt mages from other clans, as none were born from their own. That is, until in the 1st of Cloudreach, 9:11 Dragon, when Amaris came into the picture.
+                        </p>
+                        <p>
+                            Amaris was a very solitary child, preferring the company of her grandparents, books, and her own imagination over the other children. Early on her parents wondered if there was something 'wrong' with her, but dismissed it as simply shyness. When she was 10, her parents adopted a young boy when his parents fled from the city, but did not make it themselves. She was a very mother-like big sister, and it pleased her parents to see her have some social interaction.
+                        </p>
+                        <p>
+                            Amaris discovered her magic at the age of 12. When practicing archery, (and doing rather poorly at that,) just before releasing the arrow, the target she was aiming at was struck by a bolt of lightning. With clear skies ahead, the clan immediately recognized it as magic, and Amaris was wisped over to the Keeper before she could even fully comprehend what had happened. The Keeper immediately announced her as First… demoting the current studying First to Second, and the current studying Second to Third. While the Second held some resentment towards her, (which she could not blame him,) the Third, Telmala, cared not.
+                        </p>
+                        <p>
+                            While initially all the praise and attention she was getting made Amaris want to melt into a corner, she soon realized just how lucky she was. She loved spending her days apprenticing the Keeper, and felt it a lot easier to get along with the other two young mages of her clan, as there was always something to talk about in regards to the magic and history they studied. Her parents went from fretting over her spending too much time reading, to not enough. Learning the lore of her people always won over practicing magic. While she grew to become a fine mage, albeit with a near complete lack of offensive spells, her true value and pride was in her knowledge of the people.
+                        </p>
+                        <p>
+                            Amaris and Telmala connected in particular, and the two young girls developed romantic feelings for each other. Unfortunately, when Amaris was 16 and Telmala was 17, at the Arlathvhen, Telmala was sent to another clan in need of a mage. Telmala didn't want to go, not only because this was the third clan she would move to, but because it meant the feasible end of her relationship with Amaris, who was also very heartbroken, and remained that way for some time. When the two reunited at the next Arlathvhen of 9:37 Dragon, they even contemplated running away together. However, neither felt they could abandon their clans.Amaris received her vallaslin when she was 21; late for the average Dalish, but she was in no rush. The Keeper suggested the blood writing of Dirthamen, as he bestowed to the elves knowledge, and taught them loyalty and faith in family, something Amaris was “destined to follow in.” She accepted with honour.
+                        </p>
+                        <p>
+                            Then came the bonding proposals. Suddenly she could no longer find a moment of peace. Men would share their interest in her, and she would turn them down. Amaris knew it was not her they were interested in, but rather her magic, and the idea that their child might have magic. The Keeper encouraged this, stating that Amaris was given a precious gift, and that it was her duty to pass that down. But while Amaris strived to be a good Dalish elf in every way, this was something she simply could not do. For Amaris concluded that while she could be content with a romantic relationship, as the one she had and still ached for with Telmala, she is asexual, with no interest in sexual actiivty. Let alone having a child.
+                        </p>
+                        <p>
+                            Amaris tried to talk to her parents, who only cried for grandchildren. When she tried to talk to the Keeper, the woman simply reminded her that the older she got, the less likely she could deliver a healthy baby, and maybe it was time to finally pick someone, anyone, and then they'd leave her alone. This was the first time Amaris ever argued with the Keeper, and as a result she was made to feel like a child herself. Amaris contemplated this, reasoning that maybe if she just did it and got it over with she could finally be at peace. But the thought made her cringe. So she continued to avoid everyone as best she could.
+                        </p>
+                    </article>
+
+                    <!--
+                        INVOLVEMENT SECTION
+
+                        - Same as background section mostly.
+                        - I added additional section tags to wrap the additional game sections. So Inquisition is wrapped in a section, and the DLCs are all wrapped in their own sections within the Inquisition section.  
+                    -->
+                    <article id="involvement">
+                        <header class="article-header">
+                            <h2>Involvement</h2>
+                        </header>
+                        
+                        <section id="da-inquisition">
+                            <h3>Dragon Age: Inquisition</h3>
+                            <p>
+                                The day came when a handful of hunters returned in a panic, reporting that war was headed their way. In order to avoid conflict, the clan was forced to leave the countryside and flee to the forest outside of Wycome. When the clan heard news of the Conclave, the Keeper asked Amaris to discreetly attend, and bring back news. The Keeper did not elaborate beyond that, and Amaris didn't ask, seeing it as a way to put off the pressure to bare a child even longer. So she and a few clan members left to cross the sea into Ferelden. Amaris never assumed she wouldn't be returning.
+                            </p>
+                            <p>
+                                Of course, a dose of amnesia and a strange, painful mark on her hand with the ability to close the new found fade rifts in the sky is quite the road block. When Amaris woke up in a Chantry prison, interrogated by two strange humans over something she knew nothing of, she was afraid and angry. Most of her experience with the Chantry was with the templars and missionaries harassing her clan from time to time. She had heard stories of templars raiding and taking Dalish mages captive from other clans in the Free Marches, and with no memory of what happened, assumed the same had been done to her. But when Cassandra showed her the Breach in the sky, raining demons, she put aside her distrust and agreed to do what she could to stop it, with her mysterious new mark.
+                            </p>
+                            <p>
+                                Unfortunately, her attempt was only partially successful. After Cassandra and Leliana declare the Inquisition reborn, they not so gently pointed out that with so many blaming her for the death of the Divine, she would no doubt be killed before making it back to her clan. And so Amaris agreed, knowing the Breach needed to be sealed for good, on the condition that they do not address her as the “Herald of Andraste…” a condition no one abided.
+                            </p>
+                            <p>
+                                When the Inquisition started out, Amaris hated it with a passion, and was very afraid of much around her. Templars were everywhere. Chantry sisters. Angry nobles. Adoring people saying she was a holy figure for a religious organization that not only did she not believe in, but actively oppressed her people. The only things that kept her going were chances to do good, and using Inquisition resources to satisfy her own interests in elven history, like exploring the ancient temple, Solasan. She was also eager to support the rebel mages, who after foiling a time-travelling Tevinter cultist scheme, she offered an alliance with. But the Venatori bothered Amaris. Even after successfully closing the Breach, she felt like there was something yet to come.
+                            </p>
+                            <p>
+                                And so it did. After Corypheus and his Red Templars destroyed Haven, Amaris was incredibly distraught. Not just because she witnessed immense death and destruction—including nearly her own—at the hands of a monstrous creature claiming godhood, but because it seemed like she would never be able to leave the chaos behind. But being named Inquisitor gave her a newfound sense of determination. If the humans wished to put her in such a position, even officialize it, she would make the best of it.
+                            </p>
+                            <p>
+                                Amaris accomplished much as Inquisitor. She never missed an opportunity to explore a historic site of her people. Whenever she came across those in need of help, she always took the time to do so. But these things paled in comparison to her bigger influences, such as saving and recruiting the Grey Wardens from Venatori control, and seeing true rule over the Orlesian Empire rest in the hands of the elven leader, Briala. (Who she would readily admit to having a minor infatuation with.)
+                            </p>
+                            <p>
+                                Amaris was both amazed and incredibly discouraged to discover the Temple of Mythal, and the living ancient elves. She had so many questions, and they had no answers. And so when Abelas offered the Well of Sorrows' knowledge to them, she instantly decided it would be her to drink from it. Morrigan's protests only made her surer; she had just spent the entire time trying to explain to Amaris' own culture to her, and now she wanted the gift of lost elven history for herself? Amaris couldn't push her out of the way fast enough.
+                            </p>
+                            <p>
+                                While the Well's whispering in the back of her mind created some displeasure at first, Amaris learned to tune them in and out. After that, she was often found sitting alone in her room, furiously writing in her books about anything and everything they would speak of. Does it not count if it's only Fade tongue?
+                            </p>
+                            <p>
+                                Over time, Amaris also developed a romantic bond with Solas, the mysterious elven mage she originally saw as a jerk rival. Their relationship turned for the better when Solas questioned if he was wrong about the Dalish, to which Amaris said yes. From that point on, she also spent her free time enjoying many dates in the Fade, and discussions on magic. She was completely blindsided by him breaking things off, initially thinking it was because she drank from the well, or because she refused his offer to remove the vallaslin she proudly wore as a mark of her Dalish culture… or because she would not sleep with him. While Solas tried to say otherwise, the "it's not you, it's me" line never had a history of working well. Just like with Telmala, Amaris fell into a state of heartbreak. And as much as she did not want to, she still held feelings for Solas.
+                            </p>
+                            <p>
+                                Discovering that an essence of Mythal's spirit lived on in an old, suspicious seeming human both confused and disappointed Amaris. She couldn't understand why if one of the Creators lived on, they wouldn't help the people. She couldn't understand why Mythal would chose a human to live in over one of her own. And the idea of a human now having magical control over her scared her to no end. Yet again, she had so many questions, and no time for answers.
+                            </p>
+
+                            <!-- JAWS OF HAKKON SECTION -->
+                            <section id="jaws-of-hakkon">
+                                <h4>Jaws of Hakkon</h4>
+                                <p>
+                                    The huge history lover she is, Amaris was very interested to uncover the truth about the last Inquisitor, even if it was Chantry history. But the more and more the Inquisition discovered, the more Amaris couldn't help but feel a sense of familiarity to Ameridan. She at first brushed it off as simply having the same title and responsibilities, and that all the elven signs must have been from his lover, Telana, who Amaris was very satisfied to prove she not only existed, but was an elven mage like herself.
+                                </p>
+                                <p>
+                                   Amaris also enjoyed visiting and then working with the Avvar of Stone-Bear Hold. While some of her companions found their culture 'strange' and 'backwards,' Amaris did her best to keep an open mind, always remembering that many would say the same about her people.
+                                </p>
+                                <p>
+                                    While Amaris was amazed to confirm Telana's elvenness, she was in total awe to see that Ameridan was too. She looked at him, holding his staff, wearing the same vallaslin of Dirthamen as she did, and saw herself. But that initial wonderment faded, when after defeating the Hakkon-posessed dragon, she had a chance to think. The Chantry, like so many things, had rewritten Ameridan's story. They turned an inspiring elven mage into a human warrior. Her awe turned to dread and fear. For many nights following, she had nightmares of the same thing happening to her.
+                                </p>
+                            </section>
+
+                            <!-- THE DESCENT SECTION -->
+                            <section id="the-descent">
+                                <h4>The Descent</h4>
+                                <p>
+                                    If she were to be honest, Amaris would admit to being even more afraid of venturing into the Deep Roads than she was staring down Corypheus. Unlike Corypheus, the Taint was a not something you could run away from. Couple that with the growing feeling of claustrophobia as they went deeper and deeper down, the endless Darkspawn, the mysterious Sha-Brytol, and a mountainous volume of lyrium… she started to miss the surface pretty fast.
+                                </p>
+                                <p>
+                                    Still, she read the earthquakes as the earth trying to tell them something, and knew there had to be an explanation for them. She did not believe Valta's theory about Titans, though. At least not at first. But as the band collected more evidence to fit the Shaper's theory, she started to wonder. When the caverns opened up into great seas and greenery, Amaris felt less confined, and more in awe of the fact that such beauty could exist so far underground. It was this that led her to have the epiphany that they must have been inside the Titan. In the end though, Amaris walked away from the adventure in frustration from having more questions than answers, and concerned for Valta's wellbeing. When the Inquisition got word that Renn's body went missing and Valta was nowhere to be found, she cursed herself for leaving such a giant loose end hanging open. Amaris figured it wouldn't be the last they'd hear from Valta after all, but whether that was a good or bad thing, she couldn't tell.
+                                </p>
+                            </section>
+
+                            <!-- TRESPASSER SECTION -->
+                            <section id="trespasser">
+                                <h4>Trespasser</h4>
+                                <p>
+                                    When Josephine shared the news that Ferelden wanted the Inquisition to disband, Amaris immediately jumped from her seat with a “yes.” After the defeat of Corypheus, she chose to stay with the Inquisition, partially out of fear that her clan would no longer accept her, and partially because there were still rifts that needed sealing, and still messes to clean up. But it had been two years, and at this point she felt she might as well have been physically chained to her judgement chair. She had put up with the Chantry for longer than she thought she could. The role was weighing heavily on her, and she wanted nothing more than to just go. Of course, her advisors were not so enthusiastic. So she agreed to attend the Exalted Council, but inwardly decided that no matter the outcome, it was time for her to leave.
+                                </p>
+                                <p>
+                                    Being at the Winter Palace again brought back some horrible memories of the last time. She occupied her mind by focusing on all her friends, many of whom she hadn't seen in ages. It sincerely made her happy to know that they were doing well, and she tried her best to put on a brave face and pretend she was too. None of them bought it, though.
+                                </p>
+                                <p>
+                                    Finding the dead Qunari soldier offered a brilliant distraction, one she jumped on without even contemplating the seriousness of the situation at first. But where the Qunari became a distraction from the Exalted Council, what she was uncovering about the Ancient Elves became a distraction from the Qunari. The threat left her mind the minute she stepped into the elven ruins. Amaris was so excited the pain from her mark even faded from thought; she was in awe of what a discovery for her people she had stepped into, desperate to remember every detail and cursing herself for not bringing her journal with her…
+                                </p>
+                                <p>
+                                    …Only to have that excitement shatter into splinters, like being hit with a hammer in her gut. When Vivienne noted how the Creators—the Evanuris, were basically Magisters, it was enough to bring her to her knees. She felt like the world had just taken the last bit of everything she had. She wouldn't believe it, couldn't believe it, tried to find any excuse for why the mosaics in the ruins were lies, the books in the Vir Dirthara were lies, but she knew the truth was all her life, she had been worshipping slavers.
+                                </p>
+                                <p>
+                                    From that point on, Amaris was on auto-pilot. She no longer truly cared about stopping the Qunari, because she no longer cared about anything. She accepted the comfort her companions tried to give, but it didn't change anything; the wounds were too fresh. She lashed out, cursing the anchor that was killing her and in reality diverted her anger at whoever was writing her life's story onto it. And she accepted that she was going to die.
+                                </p>
+                                <p>
+                                    For a brief moment, she was near sick with delight in seeing Solas. Finally there was something, anything good to happen. But that fell too. Solas was the Dread Wolf. Fen'Harel. The monster in all the bedtime stories she heard as a child. But Amaris had one too many earthshattering revelations to even fully process things at that point. She was so numb even her heartbreak didn't have its full effect until he was gone again. In that moment, she listened to him speak, even offered to help him, because hell, she had nothing at that point, and he claimed he wanted to start the world over, even if it meant her death. But in the end, she told him their love would endure, and she would find a way to convince him to abandon his goals of destruction. She tried to convince herself this, too.
+                                </p>
+                                <p>
+                                    Amaris grieved for Solas, in a way. But now she had a purpose. She was glad that she didn't go with him when she wasn't thinking clearly, because even if there wasn't a lot of good left in her world, that didn't have to be the case for others. And as much as she absolutely would give her life for a different life for her people, the collateral damage was too high a cost. She swiftly disbanded the Inquisition as she planned to do, and drew her most trusted allies close, preparing for what lied ahead.
+                                </p>
+                            </section>
+                        </section>
+
+                        <section id="da-veilguard">
+                            <h3>Dragon Age: The Veilguard</h3>
+                            <p>WORK IN PROGRESS</p>
+                        </section>
+                    </article>
+
+                    <!--
+                        TRAITS SECTION
+
+                        - You can just add additional li elements to add traits.
+                    -->
+                    <article id="traits">
+                        <header class="article-header">
+                            <h2>Traits</h2>
+                        </header>
+                        <ul class="traits-list">
+                            <li>Hardworking</li>
+                            <li>Solitary</li>
+                            <li>Opinionated</li>
+                            <li>Blunt</li>
+                            <li>Orderly</li>
+                            <li>Romantic</li>
+                            <li>Practical</li>
+                            <li>Articulate</li>
+                            <li>Passionate</li>
+                            <li>Optimistic</li>
+                            <li>Responsible</li>
+                            <li>Clever</li>
+                            <li>Disciplined</li>
+                            <li>Gauche</li>
+                            <li>Analytical</li>
+                            <li>Curious</li>
+                            <li>Shy</li>
+                            <li>Proud</li>
+                            <li>Sensitive</li>
+                            <li>Contemplative</li>
+                            <li>Impatient</li>
+                            <li>Faithful</li>
+                            <li>Loyal</li>
+                            <li>Moody</li>
+                        </ul>
+                        <p>
+                            Amaris is shy and quiet, until she has a question. Then the best of luck to you in trying to shut her up, for she has a quizzical nature, with a desire to learn everything about anything, but especially her people and magic. But this drive for knowledge leaves little room for social skills, and Amaris prefers the company of books over people. You could say she lacks friendship-making skills. After one of the few people outside her family she cared deeply for was sent to another clan, she gained the logic that if she does not let people get too close to her, they cannot hurt her by leaving. Eventually she learns the value of having ties through the Inquisition.
+                        </p>
+                        <p>
+                            Amaris has a resting face that makes her look pouty even when she's perfectly content. This is not because she is an emotionless rock as she would let on, though. In fact, she has emotions to the extreme. Like becomes passion, and dislike becomes hatred very quickly. But she is not good at displaying these emotions. She is also very good at bottling things up in a crisis... But this results in frequent meltdowns afterwards.
+                        </p>
+                        <p>
+                            Many find it surprising that Amaris actually has a rather optimistic outlook on things, through self-determination; she dislikes admitting she cannot do something. (Of course, this means she gets frustrated when she is met with struggles.) But while many of her companions acted as if everything they did was surely going to be their death, Amaris almost always remained calm, collected, and positive she would make it through.
+                        </p>
+                        <p>
+                            Her biggest fear is assimilation, and that history will remember her incorrectly, as they did Ameridan.
+                        </p>
+                        <p>
+                            By the time Corypheus is defeated, Amaris gains an onslaught of insecurity and self-doubt, from her pursuit of knowledge repeatedly rewarded with disappointment. Amaris grows more isolated, cutting herself off from her friends and absorbing herself in her work. She tries to say everything is fine, but Amaris was never a good liar. Her friends are concerned, but keep quiet, silently hoping she will overcome her personal struggles by herself.
+                        </p>
+                    </article>
+
+                    <!--
+                        TRIVIA SECTION
+
+                        - You can just add additional li elements to add trivia.
+                    -->
+                    <article id="trivia">
+                        <header class="article-header">
+                            <h2>Trivia</h2>
+                        </header>
+                        <ul class="icon-list">
+                            <li>
+                                Amaris is attracted to all genders romantically, but is not interested in sexual activities.
+                            </li>
+                            <li>
+                                Amaris learns combat magic from Vivienne, having never learned much for offensive spells as First. In return, she taught Vivenne a bit of elven magic.
+                            </li>
+                            <li>
+                                The angled scar on her temple was from the Temple of Sacred Ashes explosion.
+                            </li>
+                            <li>
+                                She really, really hates being called the 'Herald of Andraste,' and insisted it was bullshit from the beginning.
+                            </li>   
+                            <li>
+                                Amaris speaks without contractions. When asked if it was a Dalish thing, she explained that it was simply her personal manner. “If something is important enough to say, I can take the time to say it.” When Cole is in her head, he speaks without contractions as well. (She loses this trait by the time of Dragon Age: The Veilguard.)
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!--
+                        GALLERY SECTION
+                        
+                        - To add an image to the gallery just add an additional div with the class 'gallery-container' with the image inside.
+                        - You can include a p tag to serve as a caption or leave it out.
+                    -->
+                    <article id="gallery">
+                        <header class="article-header">
+                            <h2>Gallery</h2>
+                        </header>
+                        <div class="gallery-container">
+                            <div class="image-container">
+                                <img src="./images/crop3.webp" />
+                                <p>Caption 1</p>
+                            </div>
+                            <div class="image-container">
+                                <img src="./images/photo-1501854140801-50d01698950b.jpg" />
+                                <p>Caption 2</p>
+                            </div>
+                            <div class="image-container">
+                                <img src="./images/photo-1513836279014-a89f7a76ae86.jpg" />
+                                <p>Caption 3</p>
+                            </div>
+                            <div class="image-container">
+                                <img src="./images/photo-1518495973542-4542c06a5843.jpg" />
+                                <p>Caption 4</p>
+                            </div>
+                            <div class="image-container">
+                                <img src="./images/photo-1577833780113-9ce85d64d49d.jpg" />
+                                <p>Caption 5</p>
+                            </div>
+                            <div class="image-container">
+                                <img src="./images/reference.jpg" />
+                                <p>Caption 6</p>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+
+                <!-- RIGHT SECTION -->
+                <section class="right-content">
+                    
+                    <!--
+                        SPOTIFY PLAYLIST
+
+                        - To replace the spotify playlist with another one, open the playlist in spotify and click the three dots, then click Share -> Embed playlist
+                        - You can change the height if you want but leave the 100% width.
+                        - Then just click copy and paste the copied code to replace the current iframe tag.
+                    -->
+                    <article id="spotify">
+                        <header class="article-header">
+                            <h2>Playlist</h2>
+                        </header>
+                        <iframe
+                            data-testid="embed-iframe"
+                            style="border-radius: 12px"
+                            src="https://open.spotify.com/embed/playlist/5w8niXd8hd50XInpbctmwu?utm_source=generator"
+                            width="100%"
+                            height="352"
+                            frameborder="0"
+                            allowfullscreen=""
+                            allow="
+                                autoplay;
+                                clipboard-write;
+                                encrypted-media;
+                                fullscreen;
+                                picture-in-picture;
+                            "
+                            loading="lazy"
+                        ></iframe>
+                    </article>
+
+                    <!--
+                        FAMILY SECTION
+
+                        - To add additional family members, copy one of the below section elements and replace the text in the tags. Make sure you also replace the id element on the section to something unique for the new family member.
+                        - You can add addition paragraphs to any family member if you want :) It'll handle the spacing for you.
+                    -->
+                    <article
+                        class="filled-article"
+                        id="family"
+                    >
+                        <header>
+                            <h2>Family</h2>
+                        </header>
+
+                        <!-- FAMILY MEMBER -->
+                        <section id="p-grandfather-camlen">
+                            <button class="family-section-toggle">
+                                <i class="fa fa-caret-right"></i> Camlen — Paternal Grandfather
+                            </button>
+                            <div class="family-member-info">
+                                <p>
+                                    For a long time, Clan Lavellan always had to adopt mages from other clans, as none were born from their own. Camlen came to the clan as a young boy for this reason. He was a dutiful First, with a particularly strong skill in healing magic. Because of his talent, he often accompanied Clan Lavellan's trading envoys to the Hercinia alienage, whenever tehy were in the area, to offer his gift to the city brethren as discreetly as possible. This is how he met Ora.
+                                </p>
+                            </div>
+                        </section>
+
+                        <!-- FAMILY MEMBER -->
+                        <section id="p-grandmother-ora">
+                            <button class="family-section-toggle">
+                                <i class="fa fa-caret-right"></i> Ora — Paternal Grandmother
+                            </button>
+                            <div class="family-member-info">
+                                <p>
+                                    Ora worked as an apothecary's assistant, and brought her skills as a herbalist back to the Hercinia alienage. She worked closely with Camlen whenever he visited, and a romance bloomed between the two. When Ora became pregant, Camlen wanted to bring her back to Clan Lavellan, but she refused to leave the city. Unfortunately, Ora did not survive giving birth to their son, Mirassal.
+                                </p>
+                            </div>
+                        </section>
+
+                        <!-- FAMILY MEMBER -->
+                        <section id="father-mirassal">
+                            <button class="family-section-toggle">
+                                <i class="fa fa-caret-right"></i> Mirassal — Father
+                            </button>
+                            <div class="family-member-info">
+                                <p>
+                                    Mirassal is “just” a hunter, and despite how important hunters are to the clan, always felt bitter about not being a mage like his father. As such, he took to living vicariously through Amaris, after she developed her magic. While it made for some bonding, it also created tension between them, as her father's encouragement easily slipped into pressure.
+                                </p>
+                            </div>
+                        </section>
+
+                        <!-- FAMILY MEMBER -->
+                        <section id="m-grandmother-elnora">
+                            <button class="family-section-toggle">
+                                <i class="fa fa-caret-right"></i> Elnora — Maternal Grandmother
+                            </button>
+                            <div class="family-member-info">
+                                <p>
+                                    When Elnora was still a young hunter, she nearly plummeted to her death while chasing a ram near a rocky slope. While she survived, bot her legs were crushed, leaving her with limited mobility and chronic pain. While she lost her ability to hunt, she gained a cherished role in helping raise the clan's children.
+                                </p>
+                            </div>
+                        </section>
+
+                        <!-- FAMILY MEMBER -->
+                        <section id="m-grandmother-adahlen">
+                            <button class="family-section-toggle">
+                                <i class="fa fa-caret-right"></i> Adahlen — Maternal Grandmother
+                            </button>
+                            <div class="family-member-info">
+                                <p>
+                                    Ada was seventeen when she and her parents boarded a ship to the Free Marches to escape the war in Ferelden, and instead fell victim to Tevinter slavers. Clan Lavellan encountered the slave ship crossing the Amaranthine Ocean and subsequently freed the would-be slaves. Ada's family chose to stay with the clan, with Ada almost immediately becoming enamoured with the archer who personally rescued her. She and Elnora bonded the same day Ada received her vallaslin, and have had an inseparable partnership ever since.
+                                </p>
+                            </div>
+                        </section>
+
+                        <!-- FAMILY MEMBER -->
+                        <section id="m-grandfather-darvas">
+                            <button class="family-section-toggle">
+                                <i class="fa fa-caret-right"></i> Darvas — Maternal Grandfather
+                            </button>
+                            <div class="family-member-info">
+                                <p>
+                                    Darvas was the type of person who took everything very seriously and cautiously. In almost every way, an opposite of Elnora. Despite this, they made good childhood friends and retained that friendship into adulthood. When Elnora and Ada wanted to have a child, they asked Darvas if he would be willing to help. Darvas never had any interest in bonding with anyone, but enjoyed caring for the clan's children, and his one condition was that he would be allowed as a father figure in the child's life. Elnora and Ada agreed—everyone in the clan helps play a role in raising the children anyway, after all—and so Atisha grew up with three parents in her life.
+                                </p>
+                            </div>
+                        </section>
+
+                        <!-- FAMILY MEMBER -->
+                        <section id="mother-atisha">
+                            <button class="family-section-toggle">
+                                <i class="fa fa-caret-right"></i> Atisha — Mother
+                            </button>
+                            <div class="family-member-info">
+                                <p>
+                                    Atisha is a Halla Keeper of the clan, and often half-jokingly speaks about liking halla more than other people. It's something Amaris could always relate to. That being said, Amaris also grew up feeling a little jealous of the halla, who her mother appeared to prefer over her own daughter. It of course was not that her mother didn't love her; just that she isn't great at expressing it.
+                                </p>
+                            </div>
+                        </section>
+
+                        <!-- FAMILY MEMBER -->
+                        <section id="brother-talon">
+                            <button class="family-section-toggle">
+                                <i class="fa fa-caret-right"></i> Talon — Adopted Brother
+                            </button>
+                            <div class="family-member-info">
+                                <p>
+                                    While moving down the coast not too far from Ostwick, a Clan Lavellan fishing party spotted what looked like a recent wreck of a small ship, washed up on the beach. They sailed in to collect any salvage, and found two deceased elves and their miraculously living infant child. The fishermen of course brought the child back to the clan. Atisha had almost died giving birth to Amaris ten years prior, but she and Mirassal had always wanted more children. They agreed to adopt the child, and Amaris quickly became a very mother-like big sister.
+                                </p>
+                            </div>
+                        </section>
+                    </article>
+
+                    <!-- REFERENCE SECTION -->
+                    <article
+                        class="filled-article"
+                        id="reference"
+                    >
+                        <header>
+                            <h2>REFERENCE</h2>
+                        </header>
+                            
+                        <img src="./images/reference.jpg" />
+                            
+                        <a href="https://artfight.net/character/8277720.amaris-lavellan">
+                            Amaris's ref sheet is now up on Art Fight! You can view it on the official site for way better quality.
+                        </a>
+                    </article>
+                </section>
+            </div>
+        </div>
+    </main>
+  </body>
+</html>

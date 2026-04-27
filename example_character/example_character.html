@@ -1,0 +1,439 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Change text in title element to change the tab title for each page. -->
+    <title>tepkunset - Example Character</title>
+    <link href="../style.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/flexmasonry/dist/flexmasonry.css">
+    <script src="https://unpkg.com/flexmasonry/dist/flexmasonry.js"></script>
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <header>
+        <div class="inner-container">
+            <!-- 
+                MAIN NAVIGATION
+
+                To add a new character to the site nav:
+                - First create a new folder with your character's name without spaces ("example_character" is the existing example)
+                - Then duplicate the example_character.html file and change the name of that as well to the character's name without spaces (ex. "example_character.html")
+                - Add a new 'li' elemente to the 'ul' below with a link to that file formatted like './folder_name/file_name.html' (ex. "./example_character/example_character.html")
+                - Make sure to add this li to the main nav in every html file so that it shows up in the nav on all pages
+                - Add the 'selected-nav' class to the li that corresponds to the current html file (so in the example_character.html file you would add to the li that links to that file) in order to highlight the current page link in the nav
+            -->
+            <nav class="main-nav">
+                <ul>
+                    <li>
+                        <a href="/">Amaris Lavellan</a>
+                    </li>
+                    <li class="selected-nav">
+                        <a href="./example_character/example_character.html">Example Character</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <!-- 
+            HEADER
+
+            - The below header contains the page name and the quote 
+        -->
+        <header class="inner-container">
+            <h1>Example Character</h1>
+            <blockquote>
+                <p>“Quote text here.”</p>
+            </blockquote>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <div class="main-content-wrapper inner-container">
+            
+            <!-- LEFT SECTION -->
+            <section class="left-content">
+                
+                <!--
+                    CONTENT NAVIGATION
+
+                    - The below navigation is for the contents of the page.
+                    - Each li element contains a link to a section on the page. This is done using the 'id' element. The code 'href="#profile"' will jump down the page to the element with the id 'profile'. (Each id must be unique per page, but they can be repeated on separate pages.)
+                    - The li elements containing a ul element are sub-sections. You can add further sub-sections if necessary by creating a li in whichever ul you want to add a subsection to and then adding a ul inside that li with its own li elements.
+                -->
+                <div class="content-nav">
+                    <button class="toggle-content-nav">
+                        <span><i class="fa fa-list"></i> Contents</span>
+                        <span><i class="fa fa-chevron-down"></i></span>
+                    </button>
+                    <nav>
+                        <ul>
+                            <li>
+                                <a href="#profile">Profile</a>
+                            </li>
+                            <li>
+                                <a href="#links">Links</a>
+                            </li>
+                            <li>
+                                <a href="#background">Background</a>
+                            </li>
+                            <li>
+                                <a href="#involvement">Involvement</a>
+                            </li>
+                            <li>
+                                <ul>
+                                    <li>
+                                        <a href="#da-inquisition">Dragon Age: Inquisition</a>
+                                    </li>
+                                    <li>
+                                        <ul>
+                                            <li>
+                                                <a href="#jaws-of-hakkon">Jaws of Hakkon</a>
+                                            </li>
+                                            <li>
+                                                <a href="#the-descent">The Descent</a>
+                                            </li>
+                                            <li>
+                                                <a href="#trespasser">Trespasser</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="#da-veilguard">Dragon Age: The Veilguard</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#traits">Traits</a>
+                            </li>
+                            <li>
+                                <a href="#trivia">Trivia</a>
+                            </li>
+                            <li>
+                                <a href="#gallery">Gallery</a>
+                            </li>
+                            <li>
+                                <a href="#spotify">Spotify Playlist</a>
+                            </li>
+                            <li>
+                                <a href="#family">Family</a>
+                            </li>
+                            <li>
+                                <a href="#reference">Reference</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                
+                <!-- 
+                    PROFILE IMAGE 
+
+                    - Each example character folder should have its own image folder within it. Then you can just preface each image filename with './images/' to pull from the image folder that's in the same folder as the current html file.
+                    - So for example, in example_character.html file the './images/' prefix tells the site to pull from the images folder inside the example_character folder.
+                -->
+                <img
+                    src="./images/placeholder.jpg"
+                    alt="Amaris Lavellan"
+                />
+                
+                <!--
+                    PROFILE DETAILS
+
+                    - The profile details are just set up in a table. Each tr element is a row and each td is a cell in that row.
+                -->
+                <article id="profile">
+                    <header class="article-header">
+                        <h2>Profile</h2>
+                    </header>
+                    <table>
+                        <tr>
+                            <td>Name</td>
+                            <td>Amaris Lavellan</td>
+                        </tr>
+                        <tr>
+                            <td>Pronouns</td>
+                            <td>She/Her</td>
+                        </tr>
+                        <tr>
+                            <td>Sexuality</td>
+                            <td>(Biromantic) Asexual</td>
+                        </tr>
+                        <tr>
+                            <td>Titles</td>
+                            <td>Inquisitor</td>
+                        </tr>
+                        <tr>
+                            <td>Affiliation</td>
+                            <td>The Inquisition</td>
+                        </tr>
+                        <tr>
+                            <td>Age</td>
+                            <td>30 (as of 9:41 Dragon)</td>
+                        </tr>
+                        <tr>
+                            <td>Lineage</td>
+                            <td>Elf</td>
+                        </tr>
+                        <tr>
+                            <td>Class</td>
+                            <td>Mage (Rift Magic)</td>
+                        </tr>
+                    </table>
+                </article>
+
+                <!--
+                    LINKS
+
+                    - Just add a new li element with an a element inside it to the below ul to add additional links.
+                -->
+                <article id="links">
+                    <header class="article-header">
+                        <h2>Links</h2>
+                    </header>
+                    <ul class="icon-list">
+                        <li>
+                            <a href="https://www.tumblr.com/dalishious/tagged/amaris%20lavellan">
+                                Tumblr Tag (#amaris lavellan)
+                            </a>
+                        </li>
+                    </ul>
+                </article>
+            </section>
+
+            <div class="secondary-content-wrapper">
+
+                <!-- MIDDLE SECTION -->
+                <section class="middle-content">
+
+                    <!-- This just contains the text that goes above the background section. You can remove this if you want and the content will adjust accordingly. -->
+                    <article>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. <em>Vivamus imperdiet</em> vulputate nibh in blandit. Donec laoreet dui sed velit fringilla, vel accumsan nisi hendrerit. Quisque porttitor enim magna, ac scelerisque justo maximus nec.
+                        </p>
+                    </article>
+
+                    <!--
+                        BACKGROUND SECTION
+
+                        - To add additional text just make sure every paragraph is wrapped in a p tag and all the spacing should be handled for you.
+                    -->
+                    <article id="background">
+                        <header class="article-header">
+                            <h2>Background</h2>
+                        </header>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus imperdiet vulputate nibh in blandit. Donec laoreet dui sed velit fringilla, vel accumsan nisi hendrerit. Quisque porttitor enim magna, ac scelerisque justo maximus nec. Duis molestie arcu ipsum, varius accumsan quam iaculis sit amet. Fusce a lectus efficitur, tincidunt risus sed, fringilla sem. Maecenas rhoncus eros at eros porta, eget egestas turpis fringilla. Aliquam sapien dolor, dapibus vel condimentum vitae, vestibulum vel enim. Proin sem eros, finibus quis ex sit amet, suscipit faucibus enim.
+                        </p>
+                    </article>
+
+                    <!--
+                        INVOLVEMENT SECTION
+
+                        - Same as background section mostly.
+                        - I added additional section tags to wrap the additional game sections. So Inquisition is wrapped in a section, and the DLCs are all wrapped in their own sections within the Inquisition section.  
+                    -->
+                    <article id="involvement">
+                        <header class="article-header">
+                            <h2>Involvement</h2>
+                        </header>
+                        
+                        <section id="da-inquisition">
+                            <h3>Dragon Age: Inquisition</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus imperdiet vulputate nibh in blandit. Donec laoreet dui sed velit fringilla, vel accumsan nisi hendrerit. Quisque porttitor enim magna, ac scelerisque justo maximus nec. Duis molestie arcu ipsum, varius accumsan quam iaculis sit amet. Fusce a lectus efficitur, tincidunt risus sed, fringilla sem. Maecenas rhoncus eros at eros porta, eget egestas turpis fringilla. Aliquam sapien dolor, dapibus vel condimentum vitae, vestibulum vel enim. Proin sem eros, finibus quis ex sit amet, suscipit faucibus enim.
+                            </p>
+
+                            <!-- JAWS OF HAKKON SECTION -->
+                            <section id="jaws-of-hakkon">
+                                <h4>Jaws of Hakkon</h4>
+                                <p>
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus imperdiet vulputate nibh in blandit. Donec laoreet dui sed velit fringilla, vel accumsan nisi hendrerit. Quisque porttitor enim magna, ac scelerisque justo maximus nec. Duis molestie arcu ipsum, varius accumsan quam iaculis sit amet. Fusce a lectus efficitur, tincidunt risus sed, fringilla sem. Maecenas rhoncus eros at eros porta, eget egestas turpis fringilla. Aliquam sapien dolor, dapibus vel condimentum vitae, vestibulum vel enim. Proin sem eros, finibus quis ex sit amet, suscipit faucibus enim.
+                                </p>
+                            </section>
+
+                            <!-- THE DESCENT SECTION -->
+                            <section id="the-descent">
+                                <h4>The Descent</h4>
+                                <p>
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus imperdiet vulputate nibh in blandit. Donec laoreet dui sed velit fringilla, vel accumsan nisi hendrerit. Quisque porttitor enim magna, ac scelerisque justo maximus nec. Duis molestie arcu ipsum, varius accumsan quam iaculis sit amet. Fusce a lectus efficitur, tincidunt risus sed, fringilla sem. Maecenas rhoncus eros at eros porta, eget egestas turpis fringilla. Aliquam sapien dolor, dapibus vel condimentum vitae, vestibulum vel enim. Proin sem eros, finibus quis ex sit amet, suscipit faucibus enim.
+                                </p>
+                            </section>
+
+                            <!-- TRESPASSER SECTION -->
+                            <section id="trespasser">
+                                <h4>Trespasser</h4>
+                                <p>
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus imperdiet vulputate nibh in blandit. Donec laoreet dui sed velit fringilla, vel accumsan nisi hendrerit. Quisque porttitor enim magna, ac scelerisque justo maximus nec. Duis molestie arcu ipsum, varius accumsan quam iaculis sit amet. Fusce a lectus efficitur, tincidunt risus sed, fringilla sem. Maecenas rhoncus eros at eros porta, eget egestas turpis fringilla. Aliquam sapien dolor, dapibus vel condimentum vitae, vestibulum vel enim. Proin sem eros, finibus quis ex sit amet, suscipit faucibus enim.
+                                </p>
+                            </section>
+                        </section>
+
+                        <section id="da-veilguard">
+                            <h3>Dragon Age: The Veilguard</h3>
+                            <p>
+                              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus imperdiet vulputate nibh in blandit. Donec laoreet dui sed velit fringilla, vel accumsan nisi hendrerit. Quisque porttitor enim magna, ac scelerisque justo maximus nec. Duis molestie arcu ipsum, varius accumsan quam iaculis sit amet. Fusce a lectus efficitur, tincidunt risus sed, fringilla sem. Maecenas rhoncus eros at eros porta, eget egestas turpis fringilla. Aliquam sapien dolor, dapibus vel condimentum vitae, vestibulum vel enim. Proin sem eros, finibus quis ex sit amet, suscipit faucibus enim.
+                            </p>
+                        </section>
+                    </article>
+
+                    <!--
+                        TRAITS SECTION
+
+                        - You can just add additional li elements to add traits.
+                    -->
+                    <article id="traits">
+                        <header class="article-header">
+                            <h2>Traits</h2>
+                        </header>
+                        <ul class="traits-list">
+                            <li>Hardworking</li>
+                            <li>Solitary</li>
+                            <li>Opinionated</li>
+                            <li>Blunt</li>
+                            <li>Orderly</li>
+                            <li>Romantic</li>
+                            <li>Practical</li>
+                            <li>Articulate</li>
+                            <li>Passionate</li>
+                            <li>Optimistic</li>
+                            <li>Responsible</li>
+                            <li>Clever</li>
+                            <li>Disciplined</li>
+                            <li>Gauche</li>
+                            <li>Analytical</li>
+                            <li>Curious</li>
+                            <li>Shy</li>
+                            <li>Proud</li>
+                            <li>Sensitive</li>
+                            <li>Contemplative</li>
+                            <li>Impatient</li>
+                            <li>Faithful</li>
+                            <li>Loyal</li>
+                            <li>Moody</li>
+                        </ul>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus imperdiet vulputate nibh in blandit. Donec laoreet dui sed velit fringilla, vel accumsan nisi hendrerit. Quisque porttitor enim magna, ac scelerisque justo maximus nec. Duis molestie arcu ipsum, varius accumsan quam iaculis sit amet. Fusce a lectus efficitur, tincidunt risus sed, fringilla sem. Maecenas rhoncus eros at eros porta, eget egestas turpis fringilla. Aliquam sapien dolor, dapibus vel condimentum vitae, vestibulum vel enim. Proin sem eros, finibus quis ex sit amet, suscipit faucibus enim.
+                        </p>
+                    </article>
+
+                    <!--
+                        TRIVIA SECTION
+
+                        - You can just add additional li elements to add trivia.
+                    -->
+                    <article id="trivia">
+                        <header class="article-header">
+                            <h2>Trivia</h2>
+                        </header>
+                        <ul class="icon-list">
+                            <li>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus imperdiet vulputate nibh in blandit. Donec laoreet dui sed velit fringilla, vel accumsan nisi hendrerit.
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!--
+                        GALLERY SECTION
+                        
+                        - To add an image to the gallery just add an additional div with the class 'gallery-container' with the image inside.
+                        - You can include a p tag to serve as a caption or leave it out.
+                    -->
+                    <article id="gallery">
+                        <header class="article-header">
+                            <h2>Gallery</h2>
+                        </header>
+                        <div class="gallery-container">
+                            <div class="image-container">
+                                <img src="./images/placeholder.jpg" />
+                                <p>Caption 1</p>
+                            </div>
+                            <div class="image-container">
+                                <img src="./images/placeholder.jpg" />
+                                <p>Caption 2</p>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+
+                <!-- RIGHT SECTION -->
+                <section class="right-content">
+                    
+                    <!--
+                        SPOTIFY PLAYLIST
+
+                        - To replace the spotify playlist with another one, open the playlist in spotify and click the three dots, then click Share -> Embed playlist
+                        - You can change the height if you want but leave the 100% width.
+                        - Then just click copy and paste the copied code to replace the current iframe tag.
+                    -->
+                    <article id="spotify">
+                        <header class="article-header">
+                            <h2>Playlist</h2>
+                        </header>
+                        <iframe
+                            data-testid="embed-iframe"
+                            style="border-radius: 12px"
+                            src="https://open.spotify.com/embed/playlist/5w8niXd8hd50XInpbctmwu?utm_source=generator"
+                            width="100%"
+                            height="352"
+                            frameborder="0"
+                            allowfullscreen=""
+                            allow="
+                                autoplay;
+                                clipboard-write;
+                                encrypted-media;
+                                fullscreen;
+                                picture-in-picture;
+                            "
+                            loading="lazy"
+                        ></iframe>
+                    </article>
+
+                    <!--
+                        FAMILY SECTION
+
+                        - To add additional family members, copy one of the below section elements and replace the text in the tags. Make sure you also replace the id element on the section to something unique for the new family member.
+                        - You can add addition paragraphs to any family member if you want :) It'll handle the spacing for you.
+                    -->
+                    <article
+                        class="filled-article"
+                        id="family"
+                    >
+                        <header>
+                            <h2>Family</h2>
+                        </header>
+
+                        <!-- FAMILY MEMBER -->
+                        <section id="p-grandfather-camlen">
+                            <button class="family-section-toggle">
+                                <i class="fa fa-caret-right"></i> Family Member
+                            </button>
+                            <div class="family-member-info">
+                                <p>
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus imperdiet vulputate nibh in blandit. Donec laoreet dui sed velit fringilla, vel accumsan nisi hendrerit. Quisque porttitor enim magna, ac scelerisque justo maximus nec. Duis molestie arcu ipsum, varius accumsan quam iaculis sit amet. Fusce a lectus efficitur, tincidunt risus sed, fringilla sem. Maecenas rhoncus eros at eros porta, eget egestas turpis fringilla. Aliquam sapien dolor, dapibus vel condimentum vitae, vestibulum vel enim. Proin sem eros, finibus quis ex sit amet, suscipit faucibus enim.
+                                </p>
+                            </div>
+                        </section>
+                    </article>
+
+                    <!-- REFERENCE SECTION -->
+                    <article
+                        class="filled-article"
+                        id="reference"
+                    >
+                        <header>
+                            <h2>REFERENCE</h2>
+                        </header>
+                            
+                        <img src="./images/placeholder.jpg" />
+                            
+                        <a href="https://artfight.net/character/8277720.amaris-lavellan">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus imperdiet vulputate nibh in blandit.
+                        </a>
+                    </article>
+                </section>
+            </div>
+        </div>
+    </main>
+  </body>
+</html>
